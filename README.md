@@ -43,6 +43,4 @@ Through this project, I gained practical experience in Python programming, machi
 
 This project demonstrates the potential of machine learning and image processing in healthcare by providing an intelligent approach to lung cancer analysis and prediction, which may contribute to faster diagnosis and better patient outcomes.
 
-## Demo
 
-Project demonstration video available on my LinkedIn profile.
