@@ -1,0 +1,1 @@
+# Analysis-and-Prediction-of-Lung-cancer-using-multi-class-SVM-on-CT-Images
